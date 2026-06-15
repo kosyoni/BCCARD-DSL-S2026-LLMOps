@@ -239,6 +239,13 @@ python -m unittest tests.test_regression_pipeline
 | Edge Cases | `01_dataset-creation/golden-set/financial_llm_edge_cases_200.csv` | 200 | 경계 케이스 |
 | Hard Negatives | `01_dataset-creation/golden-set/hard_negatives_qa_50.csv` | 50 | 오답 유도 케이스 |
 
+### 최종 데이터셋
+
+| 데이터셋 | 경로 | 설명 |
+| --- | --- | --- |
+| Benchmark (with source) | `01_dataset-creation/benchmark/benchmark_dataset_with_source.csv` | 출처 정보가 포함된 최종 벤치마크 데이터셋 |
+| Regression Golden Set | `01_dataset-creation/regression_golden_set.csv` | 배포 전 Regression Gate에 사용하는 최종 골든셋 |
+
 ---
 
 ## 환경 변수
